@@ -19,6 +19,9 @@ results/*
 !results/historical/*.json
 !results/ladder/
 !results/ladder/*.json
+!results/cactus_hybrid_results.json
+!results/public/
+!results/public/*.json
 
 # Data that is downloaded rather than shipped (CLINC150 / Banking77 / HWU64)
 data/raw/
@@ -33,3 +36,16 @@ data/raw/
 
 # SetFit/transformers scratch output
 checkpoints/
+
+# Collected utterances: personal data, never committed
+var/
+
+# dell321 overnight results: small JSON plus rendered tables
+!results/dell321/
+!results/dell321/*.json
+!results/dell321/*.md
+
+# The survey evidence is published: every number in the base-model survey must be
+# traceable to a file a reader can open.
+!results/survey-2026-11-23/
+!results/survey-2026-11-23/**
